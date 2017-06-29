@@ -1,2 +1,1 @@
-# Welcome to CREOSON!
-### An OpenSource Initiative by Simplified Logic, Inc. for PTC's CREO Parametric.
+Ignore this wikipage... Don't you just love it when someone creates the ability to "make" something but not "delete" it...
